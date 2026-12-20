@@ -1,3 +1,2 @@
-# List all dependencies
-google-cloud-bigquery==x.x.x
-requests==x.x.x
+requests>=2.31,<3
+pytest>=8.0

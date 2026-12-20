@@ -1,0 +1,20 @@
+-- Query 1
+user_id | user_name | longest_body_length
+2 | Ervin Howell | 225
+7 | Kurtis Weissnat | 218
+10 | Clementina DuBuque | 215
+4 | Patricia Lebsack | 212
+1 | Leanne Graham | 206
+
+-- Query 2
+user_id | user_name | avg_post_length
+4 | Patricia Lebsack | 217.4
+2 | Ervin Howell | 202.9
+7 | Kurtis Weissnat | 200.9
+1 | Leanne Graham | 198.3
+10 | Clementina DuBuque | 190.1
+
+-- Query 3
+day_of_week | lengthy_posts
+Wednesday | 12
+

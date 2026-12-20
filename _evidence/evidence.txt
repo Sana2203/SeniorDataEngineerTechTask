@@ -1,1 +1,6 @@
-Placeholder for any evidence you would like to supply.
+EVIDENCE
+========
+unit_test_output.txt            pytest -v output (34 passed)
+etl_run_live.txt                live ETL run against JSONPlaceholder
+analysis_output_live.txt        results of the three analysis queries
+sample_data/                    offline fixture used for --fixture-dir demos only
