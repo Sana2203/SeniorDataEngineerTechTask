@@ -19,3 +19,5 @@ pip-log.txt
 # OS related
 .DS_Store
 Thumbs.db
+blog.db
+.pytest_cache/

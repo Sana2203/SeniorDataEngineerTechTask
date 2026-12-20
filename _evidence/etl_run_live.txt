@@ -1,0 +1,7 @@
+2026-12-20 13:31:32,991 INFO etl: ETL Job Started
+2026-12-20 13:31:33,410 INFO api_client: Fetched 100 records from https://jsonplaceholder.typicode.com/posts
+2026-12-20 13:31:33,471 INFO api_client: Fetched 10 records from https://jsonplaceholder.typicode.com/users
+2026-12-20 13:31:33,477 INFO load_to_database: Loaded 10 row(s) into ca_users
+2026-12-20 13:31:33,478 INFO load_to_database: Loaded 100 row(s) into ca_posts
+2026-12-20 13:31:33,479 INFO load_to_database: Loaded 100 row(s) into ca_enriched_posts
+2026-12-20 13:31:33,487 INFO etl: ETL Job Finished: {'users': 10, 'posts': 100, 'enriched_posts': 100}

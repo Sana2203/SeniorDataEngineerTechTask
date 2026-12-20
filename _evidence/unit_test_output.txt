@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\chaga\Documents\SeniorDataEngineerTechTask\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\chaga\Documents\SeniorDataEngineerTechTask
+collecting ... collected 34 items
+
+test/test_api_client.py::test_fetch_json_list_returns_payload_and_builds_url PASSED [  2%]
+test/test_api_client.py::test_fetch_posts_and_users_use_right_endpoints PASSED [  5%]
+test/test_api_client.py::test_http_error_raises_api_error PASSED         [  8%]
+test/test_api_client.py::test_connection_error_raises_api_error PASSED   [ 11%]
+test/test_api_client.py::test_invalid_json_raises_api_error PASSED       [ 14%]
+test/test_api_client.py::test_non_list_payload_raises_api_error PASSED   [ 17%]
+test/test_api_client.py::test_build_session_mounts_retrying_adapter PASSED [ 20%]
+test/test_api_client.py::test_read_fixture PASSED                        [ 23%]
+test/test_api_client.py::test_read_fixture_missing_or_invalid PASSED     [ 26%]
+test/test_load_to_database.py::test_load_all_creates_prefixed_tables_and_rows PASSED [ 29%]
+test/test_load_to_database.py::test_load_is_idempotent PASSED            [ 32%]
+test/test_load_to_database.py::test_rerun_updates_changed_rows PASSED    [ 35%]
+test/test_load_to_database.py::test_failed_load_rolls_back PASSED        [ 38%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[] PASSED     [ 41%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[JS_] PASSED  [ 44%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[js] PASSED   [ 47%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[js_; DROP TABLE x] PASSED [ 50%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[1a_] PASSED  [ 52%]
+test/test_load_to_database.py::test_invalid_prefix_rejected[a-b_] PASSED [ 55%]
+test/test_load_to_database.py::test_column_lists_match_schema PASSED     [ 58%]
+test/test_load_to_database.py::test_run_etl_end_to_end_with_fixture PASSED [ 61%]
+test/test_load_to_database.py::test_main_returns_nonzero_on_failure PASSED [ 64%]
+test/test_load_to_database.py::test_sql_top5_avg_and_weekday PASSED      [ 67%]
+test/test_transform_data.py::test_classify_status_boundary[0-concise] PASSED [ 70%]
+test/test_transform_data.py::test_classify_status_boundary[150-concise] PASSED [ 73%]
+test/test_transform_data.py::test_classify_status_boundary[151-lengthy] PASSED [ 76%]
+test/test_transform_data.py::test_transform_users_flattens_nested_json PASSED [ 79%]
+test/test_transform_data.py::test_transform_users_tolerates_missing_nested_and_bad_records PASSED [ 82%]
+test/test_transform_data.py::test_transform_users_bad_geo_becomes_null PASSED [ 85%]
+test/test_transform_data.py::test_transform_users_duplicate_id_last_wins PASSED [ 88%]
+test/test_transform_data.py::test_transform_posts_adds_status PASSED     [ 91%]
+test/test_transform_data.py::test_transform_posts_skips_invalid_and_defaults_missing_text PASSED [ 94%]
+test/test_transform_data.py::test_enrich_posts_joins_user_details PASSED [ 97%]
+test/test_transform_data.py::test_enrich_posts_keeps_orphans_with_null_user_fields PASSED [100%]
+
+============================= 34 passed in 0.53s ==============================

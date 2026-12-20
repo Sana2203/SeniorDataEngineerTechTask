@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "name": "Sample User 1",
+  "username": "user1",
+  "email": "user1@example.org",
+  "phone": "555-0101",
+  "website": "user1.example.org",
+  "address": {
+   "street": "Street 1",
+   "suite": "Apt. 1",
+   "city": "City1",
+   "zipcode": "10001",
+   "geo": {
+    "lat": "-28.1868",
+    "lng": "-118.7113"
+   }
+  },
+  "company": {
+   "name": "Company 1",
+   "catchPhrase": "dolor aut facere",
+   "bs": "nesciunt repellat esse"
+  }
+ },
+ {
+  "id": 2,
+  "name": "Sample User 2",
+  "username": "user2",
+  "email": "user2@example.org",
+  "phone": "555-0102",
+  "website": "user2.example.org",
+  "address": {
+   "street": "Street 2",
+   "suite": "Apt. 2",
+   "city": "City2",
+   "zipcode": "10002",
+   "geo": {
+    "lat": "13.2461",
+    "lng": "139.2994"
+   }
+  },
+  "company": {
+   "name": "Company 2",
+   "catchPhrase": "excepturi aut facere",
+   "bs": "et et facere"
+  }
+ },
+ {
+  "id": 3,
+  "name": "Sample User 3",
+  "username": "user3",
+  "email": "user3@example.org",
+  "phone": "555-0103",
+  "website": "user3.example.org",
+  "address": {
+   "street": "Street 3",
+   "suite": "Apt. 3",
+   "city": "City3",
+   "zipcode": "10003",
+   "geo": {
+    "lat": "-41.4939",
+    "lng": "17.3561"
+   }
+  },
+  "company": {
+   "name": "Company 3",
+   "catchPhrase": "aut magnam repellat",
+   "bs": "optio dolor dolor"
+  }
+ },
+ {
+  "id": 4,
+  "name": "Sample User 4",
+  "username": "user4",
+  "email": "user4@example.org",
+  "phone": "555-0104",
+  "website": "user4.example.org",
+  "address": {
+   "street": "Street 4",
+   "suite": "Apt. 4",
+   "city": "City4",
+   "zipcode": "10004",
+   "geo": {
+    "lat": "13.2795",
+    "lng": "-148.9669"
+   }
+  },
+  "company": {
+   "name": "Company 4",
+   "catchPhrase": "magnam quia aut",
+   "bs": "optio aut nesciunt"
+  }
+ },
+ {
+  "id": 5,
+  "name": "Sample User 5",
+  "username": "user5",
+  "email": "user5@example.org",
+  "phone": "555-0105",
+  "website": "user5.example.org",
+  "address": {
+   "street": "Street 5",
+   "suite": "Apt. 5",
+   "city": "City5",
+   "zipcode": "10005",
+   "geo": {
+    "lat": "57.355",
+    "lng": "-71.5328"
+   }
+  },
+  "company": {
+   "name": "Company 5",
+   "catchPhrase": "provident nesciunt repellat",
+   "bs": "magnam qui nesciunt"
+  }
+ },
+ {
+  "id": 6,
+  "name": "Sample User 6",
+  "username": "user6",
+  "email": "user6@example.org",
+  "phone": "555-0106",
+  "website": "user6.example.org",
+  "address": {
+   "street": "Street 6",
+   "suite": "Apt. 6",
+   "city": "City6",
+   "zipcode": "10006",
+   "geo": {
+    "lat": "50.5802",
+    "lng": "-108.553"
+   }
+  },
+  "company": {
+   "name": "Company 6",
+   "catchPhrase": "magnam magnam dolor",
+   "bs": "excepturi esse repellat"
+  }
+ },
+ {
+  "id": 7,
+  "name": "Sample User 7",
+  "username": "user7",
+  "email": "user7@example.org",
+  "phone": "555-0107",
+  "website": "user7.example.org",
+  "address": {
+   "street": "Street 7",
+   "suite": "Apt. 7",
+   "city": "City7",
+   "zipcode": "10007",
+   "geo": {
+    "lat": "7.6391",
+    "lng": "-148.6517"
+   }
+  },
+  "company": {
+   "name": "Company 7",
+   "catchPhrase": "aut voluptatem excepturi",
+   "bs": "nostrum nesciunt et"
+  }
+ },
+ {
+  "id": 8,
+  "name": "Sample User 8",
+  "username": "user8",
+  "email": "user8@example.org",
+  "phone": "555-0108",
+  "website": "user8.example.org",
+  "address": {
+   "street": "Street 8",
+   "suite": "Apt. 8",
+   "city": "City8",
+   "zipcode": "10008",
+   "geo": {
+    "lat": "44.3566",
+    "lng": "-11.6954"
+   }
+  },
+  "company": {
+   "name": "Company 8",
+   "catchPhrase": "ut esse qui",
+   "bs": "optio occaecati optio"
+  }
+ },
+ {
+  "id": 9,
+  "name": "Sample User 9",
+  "username": "user9",
+  "email": "user9@example.org",
+  "phone": "555-0109",
+  "website": "user9.example.org",
+  "address": {
+   "street": "Street 9",
+   "suite": "Apt. 9",
+   "city": "City9",
+   "zipcode": "10009",
+   "geo": {
+    "lat": "-66.9032",
+    "lng": "-67.9153"
+   }
+  },
+  "company": {
+   "name": "Company 9",
+   "catchPhrase": "nostrum est ut",
+   "bs": "qui voluptatem facere"
+  }
+ },
+ {
+  "id": 10,
+  "name": "Sample User 10",
+  "username": "user10",
+  "email": "user10@example.org",
+  "phone": "555-01010",
+  "website": "user10.example.org",
+  "address": {
+   "street": "Street 10",
+   "suite": "Apt. 10",
+   "city": "City10",
+   "zipcode": "100010",
+   "geo": {
+    "lat": "-61.1095",
+    "lng": "-27.8382"
+   }
+  },
+  "company": {
+   "name": "Company 10",
+   "catchPhrase": "est provident nostrum",
+   "bs": "et aut facere"
+  }
+ }
+]
